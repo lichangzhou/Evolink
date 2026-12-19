@@ -23,6 +23,7 @@
 > [GitHub Issue](https://github.com/lichangzhou/Evolink/issues/new), and tell us your environment.
 > Found something broken? [Report it here](https://github.com/lichangzhou/Evolink/issues/new?template=bug_report.yml) — every report gets a reply.
 
+> **Full docs & screenshots:** [English site](https://en.7359577.xyz:8444) · [中文站](https://www.7359577.xyz/)
 ---
 
 EvoLink turns a netdisk full of media into a clean, deduplicated `.strm` library that your
