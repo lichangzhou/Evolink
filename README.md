@@ -17,6 +17,12 @@
 
 </div>
 
+> **🟢 Beta testing is open.** EvoLink and Docker-Link are looking for people to try them
+> and help find bugs. Get a **7-day Pro trial key** (starts at activation, one per person):
+> comment on our [r/selfhosted intro](https://www.reddit.com/r/selfhosted/comments/1yng80p/new_project_megathread_week_of_17_dec_2026/) or open a
+> [GitHub Issue](https://github.com/lichangzhou/Evolink/issues/new), and tell us your environment.
+> Found something broken? [Report it here](https://github.com/lichangzhou/Evolink/issues/new?template=bug_report.yml) — every report gets a reply.
+
 ---
 
 EvoLink turns a netdisk full of media into a clean, deduplicated `.strm` library that your
@@ -380,8 +386,7 @@ If Issues or Discussions don't work for you, contact me directly:
 
 | Channel | Contact |
 |---|---|
-| Email | `1543079796@qq.com` |
-| QQ | `1543079796` |
+| Email | `lichangzhou@vip.qq.com` |
 
 ⚠️ **Never paste cookies, API keys, `data/config.json` or your `.strm` contents into an
 issue.** Redact them first.
